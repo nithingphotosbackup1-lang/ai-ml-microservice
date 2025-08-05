@@ -1,0 +1,11 @@
+builder="nixpacks"
+
+healthcheckPath="/health"
+healthcheckTimeout=100
+restartPolicyType="on_failure"
+
+PORT="8000"
+PYTHONUNBUFFERED="1"
+TF_CPP_MIN_LOG_LEVEL="3"
+TRANSFORMERS_VERBOSITY="error"
+TOKENIZERS_PARALLELISM="false"
